@@ -1,0 +1,4 @@
+{
+    "labels": ["Electronics", "Apparel", "Groceries", "Home Goods", "Books", "Toys", "Beauty", "Sports"],
+    "revenue": [350000, 280000, 220000, 180000, 150000, 120000, 95000, 80000]
+}

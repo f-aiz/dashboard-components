@@ -1,0 +1,30 @@
+[
+  {
+    "title": "REVENUE",
+    "value": "₹12.8L",
+    "trend": "+18%",
+    "trendDirection": "up",
+    "note": "vs last month"
+  },
+  {
+    "title": "UNITS SOLD",
+    "value": "45.2K",
+    "trend": "+12%",
+    "trendDirection": "up",
+    "note": "vs last month"
+  },
+  {
+    "title": "MONTHLY GROWTH",
+    "value": "+18.5%",
+    "trend": null,
+    "trendDirection": null,
+    "note": "vs last month"
+  },
+  {
+    "title": "FORECAST ACCURACY",
+    "value": "89.2%",
+    "trend": null,
+    "trendDirection": null,
+    "note": "all categories"
+  }
+]

@@ -1,0 +1,22 @@
+[
+    {
+        "type": "sale",
+        "description": "High-value sale of ₹55,000 in Mumbai store.",
+        "timestamp": "2 hours ago"
+    },
+    {
+        "type": "forecast",
+        "description": "New forecast generated for Electronics category.",
+        "timestamp": "8 hours ago"
+    },
+    {
+        "type": "system",
+        "description": "System update v2.1 deployed successfully.",
+        "timestamp": "1 day ago"
+    },
+    {
+        "type": "sale",
+        "description": "Sale of ₹32,000 from Bangalore store.",
+        "timestamp": "2 days ago"
+    }
+]
